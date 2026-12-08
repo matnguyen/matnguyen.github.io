@@ -7,14 +7,16 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Matthew Nguyen, a PhD student in Computer Science at Johns Hopkins University. I am currently working under the supervision of [Dr. Michael Schatz](https://schatz-lab.org/), developing methods for large-scale long-read metagenomic analyses. 
+I’m Matthew Nguyen, a Computer Science PhD candidate in [Dr. Michael Schatz's lab](https://schatz-lab.org/) at Johns Hopkins University. I develop computational methods for long-read metagenomics. My work focuses on two questions: which microbes are present in a sample, and how accurately can we reconstruct their genomes from a mixture of sequencing reads?
 
-Research
+Current Research
+
 ======
-I’ve had the privilege of working with PIs whose guidance has been instrumental throughout my scientific career. At Simon Fraser University, [Dr. Leonid Chindelevitch](https://profiles.imperial.ac.uk/l.chindelevitch) introduced me to the field of bioinformatics, where we developed methods for genomic analyses of bacterial pathogens. Alongside [Dr. Maxwell Libbrecht](https://www.libbrechtlab.com/), we developed a method for predicting antimicrobial resistance in _Mycobacterium tuberculosis_. I also worked on lymphoma genomics and optimizing variant calling with [Dr. Ryan Morin](https://morinlab.github.io/team/). During my M.Sc. at the University of British Columbia, I was advised by [Dr. William Hsiao](https://www.sfu.ca/fhs/about/people/profiles/william-hsiao.html) and was part of [The Centre for Infectious Disease Genomics and One Health](https://cidgoh.ca/), studying the genomic composition of multi-drug resistant _E. coli_ in Qatar. 
-
-For my PhD research, I work on applying deep learning approaches for taxonomic classification that are scalable to large amounts of data obtained from long-read metagenomic sequencing.  
+I developed [**Perseus**](https://doi.org/10.1093/bioinformatics/btag687) to refine the classifications that Kraken2 assigns to long reads and assembled contigs. For example, a read may contain enough evidence to identify its genus while leaving its species uncertain. Perseus uses deep learning to determine how specific a classification the evidence supports.
 
 Background
+
 ======
-I grew up in Vancouver, BC (the Canadian one!), and attended Sir Winston Churchill Secondary School (2015). I obtained my Joint B.Sc. in Computer Science and Molecular Biology & Biochemistry from Simon Fraser University in 2020. I also received my M.Sc. in Bioinformatics from the University of British Columbia in 2023.  
+I grew up in Vancouver, BC, and earned a joint B.Sc. in Computer Science and Molecular Biology & Biochemistry at Simon Fraser University in 2020. [Dr. Leonid Chindelevitch](https://profiles.imperial.ac.uk/l.chindelevitch) introduced me to bioinformatics through research on bacterial pathogens. I worked with [Dr. Maxwell Libbrecht](https://www.libbrechtlab.com/) on predicting antimicrobial resistance in *Mycobacterium tuberculosis* and with [Dr. Ryan Morin](https://morinlab.github.io/team/) on somatic variant calling in lymphoma.
+
+In 2023, I earned my M.Sc. in Bioinformatics at the University of British Columbia. Working with [Dr. William Hsiao](https://www.sfu.ca/fhs/about/people/profiles/william-hsiao.html) at the [Centre for Infectious Disease Genomics and One Health](https://cidgoh.ca/), I studied the genomes of multidrug-resistant *E. coli* from Qatar. During my bioinformatics internship at Canexia Health, I developed a copy-number variant caller and integrated it into the company’s production Nextflow pipeline.
